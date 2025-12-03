@@ -1,0 +1,33 @@
+Subject: Plugin Updated - Rongcon QR & Shortlink Generator (my-qr-generator)
+
+Hello WordPress Plugin Review Team,
+
+Thank you for the detailed review feedback. I have addressed all issues:
+
+## Resolved Issues:
+
+1. **Plugin Name**: Changed to "Rongcon QR & Shortlink Generator" (more distinctive)
+   - Requested new slug: rongcon-qr-shortlink-generator
+
+2. **Security**: Fixed all nonce sanitization with sanitize_text_field() + wp_unslash()
+   - Added sanitize_callback to register_setting()
+
+3. **CDN Removal**: All external files now bundled locally
+   - qrcode.min.js and chart.umd.min.js in assets/libs/
+
+4. **Inline Scripts**: Converted all <script> tags to wp_enqueue_script() / wp_add_inline_script()
+
+5. **Translation**: Readme and plugin description now fully in English
+
+## Notes:
+- imagedestroy() warning is false positive (function not deprecated in any PHP version)
+- Text domain remains "my-qr-generator" pending slug confirmation
+- All features tested and working
+- No breaking changes
+
+Updated version 1.8 uploaded.
+
+Please confirm the new slug reservation so I can finalize text domain updates.
+
+Best regards,
+rchg2025
